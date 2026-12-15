@@ -1,3 +1,3 @@
 # MMTM
 
-Data analysis and visualization scripts associated with manuscript: Chaudry et al. "Multi-omic Characterization Reveals Sub-Anatomical Site Drives Cervicovaginal Microbiome Expressed Functions Despite Concordant Composition in Pregnancy"
+Data analysis and visualization scripts associated with manuscript: Chaudry et al. "Sub-Anatomical Context Shapes Cervicovaginal Microbial Gene Expression Despite Concordant Microbiome Composition in Term Pregnancy"
